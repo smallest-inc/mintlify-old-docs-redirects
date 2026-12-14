@@ -1149,7 +1149,7 @@
           "value": "waves-docs.smallest.ai"
         }
       ],
-      "destination": "https://docs.smallest.ai/models/documentation/getting-started/models?utm_source=redirect&utm_medium=old-waves-docs-fallback",
+      "destination": "https://docs.smallest.ai/models/overview?utm_source=redirect&utm_medium=old-waves-docs-home",
       "permanent": true
     },
     {
@@ -1160,7 +1160,7 @@
           "value": "atoms-docs.smallest.ai"
         }
       ],
-      "destination": "https://docs.smallest.ai/voice-agents/platform/get-started/quick-start?utm_source=redirect&utm_medium=old-atoms-docs-fallback",
+      "destination": "https://docs.smallest.ai/voice-agents/quickstart?utm_source=redirect&utm_medium=old-atoms-docs-home",
       "permanent": true
     },
     {
@@ -1171,7 +1171,7 @@
           "value": "waves-docs.smallest.ai"
         }
       ],
-      "destination": "https://docs.smallest.ai/models/documentation/getting-started/models?utm_source=redirect&utm_medium=old-waves-docs-fallback",
+      "destination": "https://docs.smallest.ai/models/overview?utm_source=redirect&utm_medium=old-waves-docs-fallback&utm_content=/:path*",
       "permanent": true
     },
     {
@@ -1182,7 +1182,7 @@
           "value": "atoms-docs.smallest.ai"
         }
       ],
-      "destination": "https://docs.smallest.ai/voice-agents/platform/get-started/quick-start?utm_source=redirect&utm_medium=old-atoms-docs-fallback",
+      "destination": "https://docs.smallest.ai/voice-agents/quickstart?utm_source=redirect&utm_medium=old-atoms-docs-fallback&utm_content=/:path*",
       "permanent": true
     }
   ]
